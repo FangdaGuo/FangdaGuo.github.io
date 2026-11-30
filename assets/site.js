@@ -197,7 +197,10 @@
     const el = document.getElementById("cv-root");
     if (!el) return;
     const title = (en, zh) => language === "en" ? en : zh;
-    const timeline = (items, kind) => (items || []).map((item) => `<article class="cv-item"><div class="cv-period">${esc(item.period)}</div><div><h3>${esc(tr(item.title || item.degree))}</h3><div class="cv-place">${esc(tr(item.organization))}${item.unit ? ` · ${esc(tr(item.unit))}` : ""}</div>${item.detail ? `<p class="cv-detail">${esc(tr(item.detail))}</p>` : ""}</div></article>`).join("");
+    const timeline = (items, kind) => (items || []).map((item) => {
+      const mentors = (item.mentors || []).map((mentor) => `<p class="cv-detail">${title("Supervisor", "导师")}: ${mentor.url ? `<a href="${esc(mentor.url)}" target="_blank" rel="noreferrer">${esc(mentor.name)}</a>` : esc(mentor.name)}</p>`).join("");
+      return `<article class="cv-item"><div class="cv-period">${esc(item.period)}</div><div><h3>${esc(tr(item.title || item.degree))}</h3><div class="cv-place">${esc(tr(item.organization))}${item.unit ? ` · ${esc(tr(item.unit))}` : ""}</div>${mentors}${item.detail ? `<p class="cv-detail">${esc(tr(item.detail))}</p>` : ""}</div></article>`;
+    }).join("");
     const metrics = (research.metrics || []).map((item) => `<div class="metric-card"><strong>${esc(item.value)}</strong><span>${bilingualText(item.label)}</span></div>`).join("");
     const projects = (data.projects || []).map((item) => `<tr><td>${esc(tr(item.title || item.name))}</td><td>${esc(tr(item.program))}</td><td>${esc(item.period)}</td><td>${esc(language === "en" ? (item.amountEn || item.amount) : item.amount)}</td><td>${esc(tr(item.role))}</td></tr>`).join("");
     const honors = (data.honors || []).map((item) => `<li>${esc(tr(item))}</li>`).join("");

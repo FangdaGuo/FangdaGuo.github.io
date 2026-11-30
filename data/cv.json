@@ -89,9 +89,36 @@
         "zh": "东北大学"
       },
       "detail": {
-        "en": "Supervisor: Prof. Guoren Wang; joint Ph.D. research at the University of Edinburgh (2016–2017, China Scholarship Council). Outstanding doctoral dissertation.",
-        "zh": "导师：王国仁教授；2016–2017 年国家公派赴爱丁堡大学博士联合培养；优秀博士学位论文。"
-      }
+        "en": "Outstanding doctoral dissertation.",
+        "zh": "优秀博士学位论文。"
+      },
+      "mentors": [
+        {
+          "name": "Prof. Guoren Wang",
+          "url": "https://guorenwang.github.io/"
+        }
+      ]
+    },
+    {
+      "period": "2016–2017",
+      "degree": {
+        "en": "Joint Ph.D. Research",
+        "zh": "博士联合培养"
+      },
+      "organization": {
+        "en": "University of Edinburgh, UK",
+        "zh": "英国爱丁堡大学"
+      },
+      "detail": {
+        "en": "China Scholarship Council joint-research program.",
+        "zh": "国家公派博士联合培养。"
+      },
+      "mentors": [
+        {
+          "name": "Prof. Wenfei Fan",
+          "url": "https://homepages.inf.ed.ac.uk/wenfei/"
+        }
+      ]
     },
     {
       "period": "2014.09–2015.09",
@@ -106,7 +133,13 @@
       "detail": {
         "en": "Full scholarship; Italian national scholarship.",
         "zh": "全奖，获意大利国家奖学金。"
-      }
+      },
+      "mentors": [
+        {
+          "name": "Prof. Virginio Cantoni",
+          "url": "https://vision.unipv.it/people/cantoni/index.html"
+        }
+      ]
     },
     {
       "period": "2013.09–2015.07",
