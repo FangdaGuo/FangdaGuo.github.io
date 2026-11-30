@@ -109,6 +109,13 @@ button { color: inherit; }
 .footer-links { display: flex; flex-wrap: wrap; align-content: start; justify-content: end; gap: 10px 19px; max-width: 390px; }
 .footer-links a { color: #d3ded6; font: 10px var(--mono); text-decoration: none; }
 .footer-links a:hover { color: var(--green); }
+.footer-counter { display: grid; grid-template-columns: minmax(230px,1fr) minmax(0,480px); align-items: center; gap: 24px; padding: 1px 0 24px; }
+.footer-counter-copy strong { display: block; color: #e8eee8; font: 600 12px var(--display); }
+.footer-counter-copy p { max-width: 470px; margin: 7px 0; color: #afbeb5; font-size: 11px; line-height: 1.6; }
+.footer-counter-copy a { color: #d3ded6; font: 9px var(--mono); text-decoration: none; }
+.footer-counter-copy a:hover { color: var(--green); }
+.flag-counter-link { justify-self: end; display: block; max-width: 100%; padding: 7px; border: 1px solid #ccc; background: #fff; line-height: 0; }
+.flag-counter-link img { display: block; width: min(100%, 430px); height: auto; }
 .footer-meta { display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-top: 1px solid rgba(255,255,255,.14); color: #91a49a; font: 9px var(--mono); }
 
 /* Shared inner pages */
@@ -281,6 +288,8 @@ button { color: inherit; }
   .page-tiles a:nth-child(n+3) { border-top: 1px solid var(--line); }
   .footer-main { display: block; padding: 30px 0; }
   .footer-links { justify-content: start; margin-top: 19px; }
+  .footer-counter { grid-template-columns: 1fr; gap: 14px; }
+  .flag-counter-link { justify-self: start; max-width: 100%; }
   .footer-meta { flex-direction: column; }
   .subpage { padding-top: 28px; padding-bottom: 60px; }
   .page-hero { padding: 21px 0 30px; }
