@@ -119,13 +119,13 @@ def github_json(url: str):
 
 
 def current_repositories(old_records: list[dict]) -> list[dict]:
-    api_records = github_json(f"{GITHUB_API}/users/{OWNER}/repos?per_page=100&sort=updated&type=owner")
+    api_records = github_json(f"{GITHUB_API}/users/{OWNER}/repos?per_page=100&sort=updated&type=owner&visibility=public")
     if not isinstance(api_records, list):
         raise RuntimeError("GitHub did not return a repository list")
     old_by_name = {item.get("name", "").lower(): item for item in old_records}
     refreshed = []
     for item in api_records:
-        if item.get("owner", {}).get("login", "").lower() != OWNER.lower() or item.get("fork"):
+        if item.get("owner", {}).get("login", "").lower() != OWNER.lower() or item.get("fork") or item.get("private"):
             continue
         previous = old_by_name.get(item["name"].lower(), {})
         refreshed.append({
