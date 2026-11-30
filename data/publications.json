@@ -1,0 +1,852 @@
+[
+  {
+    "category": "International Journal",
+    "title": "Cohesive Group Nearest Neighbor Queries on Road-Social Networks under Multi-Criteria",
+    "authors": "Fangda Guo, Ye Yuan, Guoren Wang, Lei Chen, Xiang Lian, Zimeng Wang.",
+    "venue": "IEEE Trans. Knowl. Data Eng. (TKDE), vol. 33, no. 11, pp. 3520-3536, Nov 2021. ( CCF-A, JCR-Q1, IF 10.4 )",
+    "links": [
+      {
+        "label": "Cohesive Group Nearest Neighbor Queries on Road-Social Networks under Multi-Criteria",
+        "url": "https://fangdaguo.github.io/papers/TKDE_manuscript.pdf"
+      }
+    ]
+  },
+  {
+    "category": "International Journal",
+    "title": "Using reliability risk analysis to prioritize test cases",
+    "authors": "Ying Wang, Zhiliang Zhu, Bo Yang, Fangda Guo, Hai Yu.",
+    "venue": "Journal of Systems and Software (JSS), vol. 139, pp. 14-31, May 2018. ( CCF-B, JCR-Q1, IF 3.514 )",
+    "links": [
+      {
+        "label": "Using reliability risk analysis to prioritize test cases",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0164121218300128"
+      }
+    ]
+  },
+  {
+    "category": "International Journal",
+    "title": "Improving the multimodal probabilistic semantic model by ELM classifiers",
+    "authors": "Yu Zhang, Ye Yuan, Fangda Guo, Yishu Wang, Guoren Wang.",
+    "venue": "Journal of the Franklin Institute, vol. 355, no. 4, pp. 1967-1990, Mar 2018. ( JCR-Q1, IF 4.246 )",
+    "links": [
+      {
+        "label": "Improving the multimodal probabilistic semantic model by ELM classifiers",
+        "url": "https://fangdaguo.github.io/papers/FI_manuscript.pdf"
+      }
+    ]
+  },
+  {
+    "category": "International Journal",
+    "title": "Fast Single Image Super-Resolution via Self-Example Learning and Sparse Representation",
+    "authors": "Zhiliang Zhu, Fangda Guo*, Hai Yu, Chen Chen.",
+    "venue": "IEEE Trans. Multim. (TMM), vol. 16, no. 8, pp. 2178-2190, Dec 2014. ( 中科院一区TOP, CCF-A, JCR-Q1, IF 9.7 )",
+    "links": [
+      {
+        "label": "Fast Single Image Super-Resolution via Self-Example Learning and Sparse Representation",
+        "url": "https://fangdaguo.github.io/papers/TMM_manuscript.pdf"
+      }
+    ]
+  },
+  {
+    "category": "International Journal",
+    "title": "Task Allocation in Spatial Crowdsourcing: An Efficient Geographic Partition Framework",
+    "authors": "Yan Zhao, Xuanlei Chen, Guanyu Ye, Fangda Guo, Kai Zheng*, Xiaofang Zhou.",
+    "venue": "IEEE Trans. Knowl. Data Eng. (TKDE), vol. 36, no. 9, pp. 4943-4955, Sep 2024. ( CCF-A, JCR-Q1, IF 10.4 )",
+    "links": [
+      {
+        "label": "Task Allocation in Spatial Crowdsourcing: An Efficient Geographic Partition Framework",
+        "url": "https://doi.org/10.1109/TKDE.2024.3374086"
+      }
+    ]
+  },
+  {
+    "category": "International Journal",
+    "title": "A Semantic-Consistent Few-Shot Modulation Recognition Framework for IoT Applications",
+    "authors": "Jie Su, Peng Sun, Yuting Jiang, Zhenyu Wen*, Fangda Guo*, Yiming Wu, Zhen Hong, Haoran Duan, Yawen Huang, Rajiv Ranjan, Yefeng Zheng.",
+    "venue": "IEEE Trans. Neural Networks Learn. Syst. (TNNLS), vol. 36, no. 5, pp. 8100-8111, May 2025. ( 中科院一区TOP, CCF-B, JCR-Q1, IF 10.4 )",
+    "links": [
+      {
+        "label": "A Semantic-Consistent Few-Shot Modulation Recognition Framework for IoT Applications",
+        "url": "https://doi.org/10.1109/TNNLS.2024.3441597"
+      }
+    ]
+  },
+  {
+    "category": "International Journal",
+    "title": "Domain Adaptation for Graph Representation Learning: Challenges, Progress, and Prospects",
+    "authors": "Boshen Shi, Yongqing Wang*, Fangda Guo, Bingbing Xu, Huawei Shen, Xueqi Cheng.",
+    "venue": "Journal of Computer Science and Technology (JCST), vol. 40, no. 2, pp. 283-300, Mar 2025. ( CCF-B )",
+    "links": [
+      {
+        "label": "Domain Adaptation for Graph Representation Learning: Challenges, Progress, and Prospects",
+        "url": "https://link.springer.com/article/10.1007/s11390-024-4465-x"
+      },
+      {
+        "label": "PROJECT",
+        "url": "https://github.com/FangdaGuo/Awesome-Graph-Domain-Adaptation-Papers"
+      },
+      {
+        "label": "Springer REC.",
+        "url": "https://jcst.ict.ac.cn/news/353"
+      }
+    ]
+  },
+  {
+    "category": "International Journal",
+    "title": "Dual-Dominated Community Search on Bipartite Graphs",
+    "authors": "Fangda Guo*, Yanghao Liu, Shiyuan Xu, Jiajun Xu, Haowen Gao, Di Yao, Huawei Shen, Xueqi Cheng.",
+    "venue": "IEEE Trans. Services Computing (TSC), under review. ( CCF-A, JCR-Q1, IF 5.8 )",
+    "links": [
+      {
+        "label": "CODE",
+        "url": "https://github.com/FangdaGuo/DDCS"
+      }
+    ]
+  },
+  {
+    "category": "International Journal",
+    "title": "Finding Prominent Communities in Dynamic Heterogeneous Information Networks",
+    "authors": "Yanghao Liu, Fangda Guo*, Yu Guo, Yan Zhao, Huawei Shen, Xueqi Cheng.",
+    "venue": "The International Journal on Very Large Data Bases (VLDBJ), under review. ( CCF-A, JCR-Q1, IF 3.8 )",
+    "links": []
+  },
+  {
+    "category": "International Journal",
+    "title": "STBench+: Assessing the Ability of Large Language Models in Spatio-Temporal Analysis",
+    "authors": "Wenbin Li, Yida Li, Di Yao, Ruibo Zhao, Wenjie Chen, Chang Gong, Shuai Ma, Chongyang Tao, Quanliang Jing, Haining Tan, Fangda Guo, Jingping Bi.",
+    "venue": "IEEE Trans. Services Computing (TSC), under review. ( CCF-A, JCR-Q1, IF 5.8 )",
+    "links": []
+  },
+  {
+    "category": "International Journal",
+    "title": "A Survey of Vibe Coding with Large Language Models",
+    "authors": "Yuyao Ge, Lingrui Mei, Zenghao Duan, Tianhao Li, Yujia Zheng, Yiwei Wang, Lexin Wang, Jiayu Yao, Tianyu Liu, Yujun Cai, Baolong Bi, Fangda Guo, Jiafeng Guo, Shenghua Liu, Xueqi Cheng.",
+    "venue": "arXiv:2510.12399.",
+    "links": [
+      {
+        "label": "A Survey of Vibe Coding with Large Language Models",
+        "url": "https://arxiv.org/pdf/2510.12399"
+      },
+      {
+        "label": "PROJECT",
+        "url": "https://github.com/YuyaoGe/Awesome-Vibe-Coding"
+      }
+    ]
+  },
+  {
+    "category": "International Journal",
+    "title": "HiRL: Hierarchical Reinforcement Learning for Coordinated Resource Management in Heterogeneous Edge Computing",
+    "authors": "Jianyong Zhu, Hao Chen, Juan Zhang, Fangda Guo, Albert Y. Zomaya, Renyu Yang.",
+    "venue": "IEEE Trans. Computers (TC), under review. ( CCF-A, JCR-Q2, IF 3.8 )",
+    "links": [
+      {
+        "label": "CODE",
+        "url": "https://github.com/ch-ncepu/HIRL"
+      }
+    ]
+  },
+  {
+    "category": "International Conference",
+    "title": "FedEgoIB: Federated Graph Learning with Ego-graph Information Bottleneck",
+    "authors": "Ye Zhou, Bangqi Li, Haodi Wang, Yu Guo, Fangda Guo*, Libin Jiao, Rongfang Bie.",
+    "venue": "41st Annual AAAI Conference on Artificial Intelligence (AAAI 2027), under review. ( CCF-A )",
+    "links": []
+  },
+  {
+    "category": "International Conference",
+    "title": "CrossPlan: A Post-Commit Recovery Framework for Cross-Chain Workflows",
+    "authors": "Zhefeng Sai, Shiyuan Xu, Xue Chen, Fangda Guo*, Yu Guo, Rongfang Bie.",
+    "venue": "The 2027 ACM Web Conference (WWW 2027), under review. ( CCF-A )",
+    "links": []
+  },
+  {
+    "category": "International Conference",
+    "title": "Rethinking Community Consistency in Heterogeneous Networks",
+    "authors": "Yanghao Liu, Fangda Guo*, Huawei Shen, Xueqi Cheng.",
+    "venue": "35th ACM International Conference on Information and Knowledge Management (CIKM 2026), accepted. ( CCF-B )",
+    "links": []
+  },
+  {
+    "category": "International Conference",
+    "title": "CogBench: A Controllable Benchmark for Structure-Cognition Alignment in Social Graphs",
+    "authors": "Yanghao Liu, Fangda Guo*, Huawei Shen, Xueqi Cheng.",
+    "venue": "",
+    "links": []
+  },
+  {
+    "category": "International Conference",
+    "title": "PrivDedup: Fully Outsourced Privacy-Preserving Multi-Party Deduplication",
+    "authors": "Yuxin Xi, Purong Zhang, Chen Zhang, Fangda Guo*, Xufeng Zhang, Shuang Liu, Rongfang Bie, Yu Guo.",
+    "venue": "35th ACM International Conference on Information and Knowledge Management (CIKM 2026), accepted. ( CCF-B )",
+    "links": []
+  },
+  {
+    "category": "International Conference",
+    "title": "CbvFL: Communication-Budgeted and Verifiable Federated Learning for Educational Data Mining",
+    "authors": "Nan Qin, Yue Wang, Yuan Ji, Fangda Guo*, Rongfang Bie, Xufeng Zhang, Shuang Liu, Yu Guo.",
+    "venue": "IEEE International Conference on Data Mining (ICDM 2026), accepted. ( CCF-B, selected as one of the best-ranked papers )",
+    "links": []
+  },
+  {
+    "category": "International Conference",
+    "title": "AICAP: Intent-Centric Graph Analytics for Risk-Aware Atomic Cross-Chain Data Routing",
+    "authors": "Zhefeng Sai, Shiyuan Xu, Yuan Ji, Fangda Guo*, Rongfang Bie, Yu Guo.",
+    "venue": "IEEE International Conference on Data Mining (ICDM 2026), accepted. ( CCF-B )",
+    "links": []
+  },
+  {
+    "category": "International Conference",
+    "title": "CAPMix: Robust KPI Anomaly Detection for AIOps in Noisy and Dynamic Environments",
+    "authors": "Xudong Mou, Rui Wang, Tiejun Wang, Zexin Wu, Fangda Guo, Jie Sun, Shiru Chen, Penghao Zhang, Tiezi Zhang, Tianyu Wo, Hao Peng, Chunming Hu, Xudong Liu, Renyu Yang.",
+    "venue": "41st IEEE/ACM International Conference on Automated Software Engineering (ASE 2026), accepted. ( CCF-A )",
+    "links": [
+      {
+        "label": "CODE",
+        "url": "https://github.com/alsike22/CAPMix"
+      }
+    ]
+  },
+  {
+    "category": "International Conference",
+    "title": "PMoMu: Forward and Backward Private Multi-owner and Multi-user Encrypted Database",
+    "authors": "Mingyue Wang, Yulong Ming, Fangda Guo*, Yu Guo, Xiaohua Jia.",
+    "venue": "",
+    "links": []
+  },
+  {
+    "category": "International Conference",
+    "title": "VLA-SE: Learning to Generalize Vision-Language-Action Models via Self-Evolving Framework",
+    "authors": "Shiwen Li, Jiayu Sun, Hongyuan Liu, Fangda Guo, Kaicheng Yu.",
+    "venue": "The IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2026), under review. ( CCF-A )",
+    "links": []
+  },
+  {
+    "category": "International Conference",
+    "title": "DIVA-GRPO: Enhancing Multimodal Reasoning through Difficulty-Adaptive Variant Advantage",
+    "authors": "Haowen Gao, Zhenyu Zhang, Liang Pang, Fangda Guo, Hongjian Dou, Guannan Lv, Shaoguo Liu, Tingting Gao, Huawei Shen, Xueqi Cheng.",
+    "venue": "14th International Conference on Learning Representations (ICLR 2026), accepted. ( CCF-A )",
+    "links": []
+  },
+  {
+    "category": "International Conference",
+    "title": "Detection-Guided Low-Light Image Enhancement via Adaptive Diffusion Frequency Modulation",
+    "authors": "Fei Wan, Jing Wang, Danyang Wang, Nuoya Li, Weiguo Pan, Enliang Xu, Fangda Guo*.",
+    "venue": "",
+    "links": []
+  },
+  {
+    "category": "International Conference",
+    "title": "Privacy-Preserving Multi-Party Collaborative Data Cleaning with Minimal Disclosure",
+    "authors": "Yuxin Xi, Yu Guo, Haodi Wang, Fangda Guo, Purong Zhang, Xiaohua Jia.",
+    "venue": "",
+    "links": []
+  },
+  {
+    "category": "International Conference",
+    "title": "Privacy-Preserving Access Control Scheme for Data Management via Puncturable Encryption",
+    "authors": "Shiyuan Xu, Xue Chen, Yibo Cao, Danyang Wang, Fangda Guo, Jing Wang, Siu-Ming Yiu.",
+    "venue": "",
+    "links": []
+  },
+  {
+    "category": "International Conference",
+    "title": "Open3DSearch: Zero-Shot Cross-Modal Retrieval of 3D Models Using Text Queries",
+    "authors": "Xiong Li, Yikang Yan, Zhenyu Wen, Qin Yuan, Fangda Guo, Zhen Hong, Ye Yuan.",
+    "venue": "ACM Multimedia 2025, pp. 6183-6192, Dublin, Ireland, Oct 27-31. ( CCF-A )",
+    "links": [
+      {
+        "label": "Open3DSearch: Zero-Shot Cross-Modal Retrieval of 3D Models Using Text Queries",
+        "url": "https://dl.acm.org/doi/pdf/10.1145/3746027.3755533"
+      }
+    ]
+  },
+  {
+    "category": "International Conference",
+    "title": "AutoMixer: Automated Multi-Scale Mixing for Time Series Forecasting Based on Neural Architecture Search",
+    "authors": "Jiangrong Yang, Haodi Wang, Tangyu Jiang, Rongfang Bie, Yu Guo, Fangda Guo*.",
+    "venue": "",
+    "links": [
+      {
+        "label": "CODE",
+        "url": "https://github.com/FangdaGuo/AutoMixer"
+      }
+    ]
+  },
+  {
+    "category": "International Conference",
+    "title": "FuzSearch: Towards Efficient Multi-user Encrypted Fuzzy Search for Outsourced Data Privacy-Preserving Management",
+    "authors": "Xue Chen, Shiyuan Xu, Fangda Guo*, Jing Wang, Yu Guo, Siu-Ming Yiu.",
+    "venue": "",
+    "links": []
+  },
+  {
+    "category": "International Conference",
+    "title": "HDKM: A Secure and Efficient Dynamic Key Management Scheme for Edge Computing",
+    "authors": "Zhao Bai, Yaran Duan, Nianyun Song, Fangda Guo, Chengjun Cai, Rongfang Bie, Yu Guo.",
+    "venue": "",
+    "links": []
+  },
+  {
+    "category": "International Conference",
+    "title": "ObfusGuard: Enabling Practical Protection and Ownership Guarantees for Secure Model Judging",
+    "authors": "Nianyun Song, Haodi Wang, Xue Chen, Fangda Guo*, Ru Zeng, Yu Guo, Rongfang Bie.",
+    "venue": "2026 IEEE International Conference on Multimedia and Expo (ICME 2026), under review. ( CCF-B )",
+    "links": []
+  },
+  {
+    "category": "International Conference",
+    "title": "zkNAS: Secure and Efficient Outsourced-NAS with Zero-Cost Proxies",
+    "authors": "Haodi Wang, Danyang Zhang, Tangyu Jiang, Danyang Wang, Fangda Guo*, Jing Wang, Yu Guo.",
+    "venue": "31st International Conference on Database Systems for Advanced Applications (DASFAA 2026), accepted. ( CCF-B )",
+    "links": []
+  },
+  {
+    "category": "International Conference",
+    "title": "FPP-HTLC: Achieving Faster and Privacy-Preserving Atomic Swap Protocol",
+    "authors": "Zhefeng Sai, Shiyuan Xu, Xue Chen, Fangda Guo*, Yu Guo, Rongfang Bie.",
+    "venue": "20th International Conference on Wireless Artificial Intelligent Computing Systems and Applications (WASA 2026), accepted. ( CCF-C )",
+    "links": []
+  },
+  {
+    "category": "International Conference",
+    "title": "Binder: Trusted Hardware based Federated Learning against Rollback and Forking Attacks",
+    "authors": "Zhao Bai, Mingyue Wang, Fangda Guo*, Yu Guo, Chengjun Cai, Jiming Xu, Shuang Liu.",
+    "venue": "",
+    "links": []
+  },
+  {
+    "category": "International Conference",
+    "title": "Patch Matter: Fine-grained Radio Signal Pattern Mining via Cross-modality Contrastive Pre-training",
+    "authors": "Jie Su, Yuheng Ye, Zhenyu Wen, Fangda Guo, Yejian Zhou, Xiaoqin Zhang.",
+    "venue": "",
+    "links": []
+  },
+  {
+    "category": "International Conference",
+    "title": "Toward Privacy-Preserving DualRing Signcryption for IoT Data Sharing Management in Cloud Storage",
+    "authors": "Xue Chen, Yu Guo, Haodi Wang, Shiyuan Xu, Fangda Guo*, Xiaohua Jia.",
+    "venue": "",
+    "links": []
+  },
+  {
+    "category": "International Conference",
+    "title": "Skyline Community Search over Edge-Attributed Bipartite Graphs",
+    "authors": "Fangda Guo*, Xuanpu Luo, Shiyuan Xu, Haowen Gao, Yanghao Liu, Huawei Shen, Xueqi Cheng.",
+    "venue": "31st International Conference on Database Systems for Advanced Applications (DASFAA 2026), accepted. ( CCF-B )",
+    "links": [
+      {
+        "label": "Skyline Community Search over Edge-Attributed Bipartite Graphs",
+        "url": "https://arxiv.org/pdf/2401.12895"
+      },
+      {
+        "label": "CODE",
+        "url": "https://github.com/FangdaGuo/ESC-Updated"
+      }
+    ]
+  },
+  {
+    "category": "International Conference",
+    "title": "BotTrans: A Multi-Source Graph Domain Adaptation Approach for Social Bot Detection",
+    "authors": "Boshen Shi, Yongqing Wang, Fangda Guo, Jiangli Shao, Huawei Shen, Xueqi Cheng.",
+    "venue": "European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases (ECMLPKDD 2025), pp. 228-243, Porto, Portugal, Sep 15-19. ( CCF-B )",
+    "links": [
+      {
+        "label": "BotTrans: A Multi-Source Graph Domain Adaptation Approach for Social Bot Detection",
+        "url": "https://link.springer.com/chapter/10.1007/978-3-032-06066-2_14"
+      }
+    ]
+  },
+  {
+    "category": "International Conference",
+    "title": "Harnessing the Power of Reverse Private Membership Testing for Boosting Unbalanced PSU",
+    "authors": "Yuxin Xi, Yu Guo, Shiyuan Xu, Haodi Wang, Yue Zhang, Fangda Guo*, Cong Wang, Xiaohua Jia.",
+    "venue": "",
+    "links": []
+  },
+  {
+    "category": "International Conference",
+    "title": "SecLMM: Towards Secure and Lightweight Inference Service for Large Multimodal Models",
+    "authors": "Wang Zhang, Yu Guo, Yuxin Xi, Luoxun Liu, Yue Wang, Fangda Guo*.",
+    "venue": "IEEE/ACM International Symposium on Quality of Service (IWQoS 2025), accepted. ( CCF-B )",
+    "links": [
+      {
+        "label": "SecLMM: Towards Secure and Lightweight Inference Service for Large Multimodal Models",
+        "url": "https://ieeexplore.ieee.org/document/11231191"
+      },
+      {
+        "label": "CODE",
+        "url": "https://github.com/FangdaGuo/SecLMM"
+      }
+    ]
+  },
+  {
+    "category": "International Conference",
+    "title": "Learning Evolving Tools for Large Language Models",
+    "authors": "Guoxin Chen, Zhong Zhang, Xin Cong, Fangda Guo, Yesai Wu, Yankai Lin, Wenzheng Feng, Yasheng Wang.",
+    "venue": "13th International Conference on Learning Representations (ICLR 2025), accepted. ( CCF-A )",
+    "links": [
+      {
+        "label": "Learning Evolving Tools for Large Language Models",
+        "url": "https://openreview.net/pdf?id=wtrDLMFU9v"
+      },
+      {
+        "label": "CODE",
+        "url": "https://github.com/FangdaGuo/ToolEVO"
+      }
+    ]
+  },
+  {
+    "category": "International Conference",
+    "title": "M3GIA: A Cognition Inspired Multilingual and Multimodal General Intelligence Ability Benchmark",
+    "authors": "Wei Song, Yadong Li, Jianhua Xu, Guowei Wu, Lingfeng Ming, Kexin Yi, Weihua Luo, Yi Du, Fangda Guo, Kaicheng Yu.",
+    "venue": "arXiv:2406.05343.",
+    "links": [
+      {
+        "label": "M3GIA: A Cognition Inspired Multilingual and Multimodal General Intelligence Ability Benchmark",
+        "url": "https://arxiv.org/abs/2406.05343"
+      },
+      {
+        "label": "CODE",
+        "url": "https://github.com/FangdaGuo/M3GIA"
+      }
+    ]
+  },
+  {
+    "category": "International Conference",
+    "title": "Logarithmic-size Lattice-based Linkable Ring Signature for Cloud Data Management",
+    "authors": "Xue Chen, Shiyuan Xu, Fangda Guo*, Yuer Yang, Chunxiao Li, Siu-Ming Yiu.",
+    "venue": "30th International Conference on Database Systems for Advanced Applications (DASFAA 2025), accepted. ( CCF-B )",
+    "links": [
+      {
+        "label": "Logarithmic-size Lattice-based Linkable Ring Signature for Cloud Data Management",
+        "url": "https://dasfaa2025.github.io/paper/research/research_50_paper.pdf"
+      }
+    ]
+  },
+  {
+    "category": "International Conference",
+    "title": "Lattice-based Forward Secure Certificateless Encryption Scheme for Cloud Data Management",
+    "authors": "Shiyuan Xu, Xue Chen, Yue Wang, Tianrun Xu, Fangda Guo*, Xiaoli Zhang, Siu-Ming Yiu.",
+    "venue": "30th International Conference on Database Systems for Advanced Applications (DASFAA 2025), accepted. ( CCF-B )",
+    "links": [
+      {
+        "label": "Lattice-based Forward Secure Certificateless Encryption Scheme for Cloud Data Management",
+        "url": "https://dasfaa2025.github.io/paper/research/research_28_paper.pdf"
+      }
+    ]
+  },
+  {
+    "category": "International Conference",
+    "title": "GNN-Based Persistent K-core Community Search in Temporal Graphs",
+    "authors": "Zongli Jiang, Yirui Tan, Guoxin Chen, Fangda Guo*, Jinli Zhang, Xiaolu Bai.",
+    "venue": "2024 IEEE International Conference on Big Data, pp. 569-578, Washington, USA, Dec 15-18. ( CCF-C )",
+    "links": [
+      {
+        "label": "GNN-Based Persistent K-core Community Search in Temporal Graphs",
+        "url": "https://ieeexplore.ieee.org/document/10825281"
+      }
+    ]
+  },
+  {
+    "category": "International Conference",
+    "title": "FCS-HGNN: Flexible Multi-type Community Search in Heterogeneous Information Networks",
+    "authors": "Guoxin Chen, Fangda Guo*, Yongqing Wang, Yanghao Liu, Peiying Yu, Huawei Shen, Xueqi Cheng.",
+    "venue": "33rd ACM International Conference on Information and Knowledge Management (CIKM 2024), pp. 207-217, Boise, USA, Oct 21-25. ( CCF-B )",
+    "links": [
+      {
+        "label": "FCS-HGNN: Flexible Multi-type Community Search in Heterogeneous Information Networks",
+        "url": "https://dl.acm.org/doi/abs/10.1145/3627673.3679696"
+      },
+      {
+        "label": "CODE",
+        "url": "https://github.com/FangdaGuo/FCS-HGNN"
+      }
+    ]
+  },
+  {
+    "category": "International Conference",
+    "title": "Post-Quantum Searchable Encryption Supporting User-Authorization for Outsourced Data Management",
+    "authors": "Shiyuan Xu, Yibo Cao, Xue Chen, Yu Guo, Yuer Yang, Fangda Guo*, Siu-Ming Yiu.",
+    "venue": "33rd ACM International Conference on Information and Knowledge Management (CIKM 2024), pp. 2702-2711, Boise, USA, Oct 21-25. ( CCF-B )",
+    "links": [
+      {
+        "label": "Post-Quantum Searchable Encryption Supporting User-Authorization for Outsourced Data Management",
+        "url": "https://dl.acm.org/doi/10.1145/3627673.3679522"
+      },
+      {
+        "label": "CODE",
+        "url": "https://github.com/FangdaGuo/LB-PEAKS"
+      }
+    ]
+  },
+  {
+    "category": "International Conference",
+    "title": "SACH: Significant-attributed Community Search in Heterogeneous Information Networks",
+    "authors": "Yanghao Liu, Fangda Guo*, Bingbing Xu, Peng Bao, Huawei Shen, Xueqi Cheng.",
+    "venue": "40th IEEE International Conference on Data Engineering (ICDE 2024), pp. 3283-3296, Utrecht, Netherlands, May 13-16. ( CCF-A )",
+    "links": [
+      {
+        "label": "SACH: Significant-attributed Community Search in Heterogeneous Information Networks",
+        "url": "https://ieeexplore.ieee.org/document/10598093"
+      },
+      {
+        "label": "CODE",
+        "url": "https://github.com/FangdaGuo/SACH"
+      }
+    ]
+  },
+  {
+    "category": "International Conference",
+    "title": "SecMdp: Towards Privacy-Preserving Multimodal Deep Learning in End-Edge-Cloud",
+    "authors": "Zhao Bai, Mingyue Wang, Fangda Guo*, Yu Guo, Chengjun Cai, Rongfang Bie, Xiaohua Jia.",
+    "venue": "40th IEEE International Conference on Data Engineering (ICDE 2024), pp. 1659-1670, Utrecht, Netherlands, May 13-16. ( CCF-A )",
+    "links": [
+      {
+        "label": "SecMdp: Towards Privacy-Preserving Multimodal Deep Learning in End-Edge-Cloud",
+        "url": "https://ieeexplore.ieee.org/document/10598020"
+      },
+      {
+        "label": "CODE",
+        "url": "https://github.com/FangdaGuo/SecMdp"
+      }
+    ]
+  },
+  {
+    "category": "International Conference",
+    "title": "Label Noise Correction for Federated Learning: A Secure, Efficient and Reliable Realization",
+    "authors": "Haodi Wang, Tangyu Jiang, Yu Guo, Fangda Guo*, Rongfang Bie, Xiaohua Jia.",
+    "venue": "40th IEEE International Conference on Data Engineering (ICDE 2024), pp. 3600-3612, Utrecht, Netherlands, May 13-16. ( CCF-A )",
+    "links": [
+      {
+        "label": "Label Noise Correction for Federated Learning: A Secure, Efficient and Reliable Realization",
+        "url": "https://ieeexplore.ieee.org/abstract/document/10597841"
+      }
+    ]
+  },
+  {
+    "category": "International Conference",
+    "title": "Deep Dirichlet Process Mixture Model for Non-parametric Trajectory Clustering",
+    "authors": "Di Yao, Jin Wang, Wenjie Chen, Fangda Guo, Peng Han, Jingping Bi.",
+    "venue": "40th IEEE International Conference on Data Engineering (ICDE 2024), pp. 4449-4462, Utrecht, Netherlands, May 13-16. ( CCF-A )",
+    "links": [
+      {
+        "label": "Deep Dirichlet Process Mixture Model for Non-parametric Trajectory Clustering",
+        "url": "https://ieeexplore.ieee.org/document/10598034"
+      },
+      {
+        "label": "CODE",
+        "url": "https://github.com/FangdaGuo/TrajDPM"
+      }
+    ]
+  },
+  {
+    "category": "International Conference",
+    "title": "M2TA: Enabling Few-Shot Open-Set Incremental Learning via Multi-phase Meta Task Adaptation",
+    "authors": "Taotao Li, Jie Su, Zhenyu Wen, Fangda Guo, Yiming Wu, Zhen Hong.",
+    "venue": "",
+    "links": []
+  },
+  {
+    "category": "International Conference",
+    "title": "Trajectory Completion via Context-Guided Neural Filtering and Encoding",
+    "authors": "Di Yao†, Fangda Guo†, Zhenyu Wen, Yu Guo, Peng Cheng, Yangyuan He, Jingping Bi.",
+    "venue": "29th International Conference on Database Systems for Advanced Applications (DASFAA 2024), pp. 3-19, Gifu, Japan, Jul 2-5. ( CCF-B )",
+    "links": [
+      {
+        "label": "Trajectory Completion via Context-Guided Neural Filtering and Encoding",
+        "url": "https://link.springer.com/chapter/10.1007/978-981-97-5552-3_1"
+      }
+    ]
+  },
+  {
+    "category": "International Conference",
+    "title": "TimeGAE: A Multivariate Time-Series Generation Method via Graph Auto Encoder",
+    "authors": "Zhao Bai†, Fangda Guo†, Zhuoming Zhu, Yuxin Xi, Yu Guo, Rongfang Bie.",
+    "venue": "29th International Conference on Database Systems for Advanced Applications (DASFAA 2024), pp. 103-118, Gifu, Japan, Jul 2-5. ( CCF-B )",
+    "links": [
+      {
+        "label": "TimeGAE: A Multivariate Time-Series Generation Method via Graph Auto Encoder",
+        "url": "https://link.springer.com/chapter/10.1007/978-981-97-5552-3_7"
+      }
+    ]
+  },
+  {
+    "category": "International Conference",
+    "title": "FedDGCL: Federated Graph Neural Network with Dual Graph Contrast Learning for Multivariable Time Series Forecasting",
+    "authors": "Ye Zhou, Yu Guo, Fangda Guo*, Fangming Jing, Jiangrong Yang, Rongfang Bie.",
+    "venue": "29th International Conference on Database Systems for Advanced Applications (DASFAA 2024), pp. 393-408, Gifu, Japan, Jul 2-5. ( CCF-B )",
+    "links": [
+      {
+        "label": "FedDGCL: Federated Graph Neural Network with Dual Graph Contrast Learning for Multivariable Time Series Forecasting",
+        "url": "https://link.springer.com/chapter/10.1007/978-981-97-5552-3_27"
+      }
+    ]
+  },
+  {
+    "category": "International Conference",
+    "title": "OblivChain: Enabling Oblivious Queries for Blockchain Light Clients with Malicious Security",
+    "authors": "Yifang Zhang, Mingyue Wang, Fangda Guo*, Xidi Qu, Yu Guo, Shengling Wang.",
+    "venue": "29th International Conference on Database Systems for Advanced Applications (DASFAA 2024), pp. 3-19, Gifu, Japan, Jul 2-5. ( CCF-B )",
+    "links": [
+      {
+        "label": "OblivChain: Enabling Oblivious Queries for Blockchain Light Clients with Malicious Security",
+        "url": "https://link.springer.com/chapter/10.1007/978-981-97-5562-2_1"
+      }
+    ]
+  },
+  {
+    "category": "International Conference",
+    "title": "Privacy-Preserving and Efficient Model Aggregation in Edge-Assisted Federated Learning",
+    "authors": "Shuyang Wang, Hongcheng Xie, Yu Guo, Fangda Guo*, Fangming Jing, Rongfang Bie.",
+    "venue": "29th International Conference on Database Systems for Advanced Applications (DASFAA 2024), pp. 511-521, Gifu, Japan, Jul 2-5. ( CCF-B )",
+    "links": [
+      {
+        "label": "Privacy-Preserving and Efficient Model Aggregation in Edge-Assisted Federated Learning",
+        "url": "https://link.springer.com/chapter/10.1007/978-981-97-5552-3_35"
+      }
+    ]
+  },
+  {
+    "category": "International Conference",
+    "title": "Causality and Independence Enhancement for Biased Node Classification",
+    "authors": "Guoxin Chen, Yongqing Wang, Fangda Guo*, Qinglang Guo, Jiangli Shao, Huawei Shen, Xueqi Cheng.",
+    "venue": "32nd ACM International Conference on Information and Knowledge Management (CIKM 2023), pp. 203-212, Birmingham, UK. ( CCF-B )",
+    "links": [
+      {
+        "label": "Causality and Independence Enhancement for Biased Node Classification",
+        "url": "https://dl.acm.org/doi/10.1145/3583780.3614804"
+      },
+      {
+        "label": "CODE",
+        "url": "https://github.com/FangdaGuo/CIE"
+      }
+    ]
+  },
+  {
+    "category": "International Conference",
+    "title": "TOAK: A Topology-oriented Attack Strategy for Degrading User Identity Linkage in Cross-network Learning",
+    "authors": "Jiangli Shao, Yongqing Wang, Fangda Guo*, Boshen Shi, Huawei Shen, Xueqi Cheng.",
+    "venue": "32nd ACM International Conference on Information and Knowledge Management (CIKM 2023), pp. 2208-2218, Birmingham, UK. ( CCF-B )",
+    "links": [
+      {
+        "label": "TOAK: A Topology-oriented Attack Strategy for Degrading User Identity Linkage in Cross-network Learning",
+        "url": "https://dl.acm.org/doi/10.1145/3583780.3615084"
+      },
+      {
+        "label": "CODE",
+        "url": "https://github.com/FangdaGuo/TOAK-code"
+      }
+    ]
+  },
+  {
+    "category": "International Conference",
+    "title": "CANA: Causal-enhanced Social Network Alignment",
+    "authors": "Jiangli Shao, Yongqing Wang, Fangda Guo*, Boshen Shi, Huawei Shen, Xueqi Cheng.",
+    "venue": "32nd ACM International Conference on Information and Knowledge Management (CIKM 2023), pp. 2219-2228, Birmingham, UK. ( CCF-B )",
+    "links": [
+      {
+        "label": "CANA: Causal-enhanced Social Network Alignment",
+        "url": "https://dl.acm.org/doi/10.1145/3583780.3614799"
+      },
+      {
+        "label": "CODE",
+        "url": "https://github.com/FangdaGuo/CANA_code"
+      }
+    ]
+  },
+  {
+    "category": "International Conference",
+    "title": "Improving Graph Domain Adaptation with Network Hierarchy",
+    "authors": "Boshen Shi, Yongqing Wang, Fangda Guo*, Jiangli Shao, Huawei Shen, Xueqi Cheng.",
+    "venue": "32nd ACM International Conference on Information and Knowledge Management (CIKM 2023), pp. 2249-2258, Birmingham, UK. ( CCF-B )",
+    "links": [
+      {
+        "label": "Improving Graph Domain Adaptation with Network Hierarchy",
+        "url": "https://dl.acm.org/doi/10.1145/3583780.3614928"
+      },
+      {
+        "label": "CODE",
+        "url": "https://github.com/FangdaGuo/JHGDA"
+      }
+    ]
+  },
+  {
+    "category": "International Conference",
+    "title": "Towards Dynamic and Reliable Private Key Management for Hierarchical Access Structure in Decentralized Storage",
+    "authors": "Yifang Zhang, Mingyue Wang, Yu Guo, Fangda Guo*.",
+    "venue": "32nd ACM International Conference on Information and Knowledge Management (CIKM 2023), pp. 3371-3380, Birmingham, UK. ( CCF-B )",
+    "links": [
+      {
+        "label": "Towards Dynamic and Reliable Private Key Management for Hierarchical Access Structure in Decentralized Storage",
+        "url": "https://dl.acm.org/doi/10.1145/3583780.3615090"
+      }
+    ]
+  },
+  {
+    "category": "International Conference",
+    "title": "Cross-Scenario Maneuver Decision with Adaptive Perception for Autonomous Driving",
+    "authors": "Yuan Fu, Shuncheng Liu, Yuyang Xia, Fangda Guo, Kai Zheng.",
+    "venue": "32nd ACM International Conference on Information and Knowledge Management (CIKM 2023), pp. 535-544, Birmingham, UK. ( CCF-B )",
+    "links": [
+      {
+        "label": "Cross-Scenario Maneuver Decision with Adaptive Perception for Autonomous Driving",
+        "url": "https://dl.acm.org/doi/10.1145/3583780.3614831"
+      }
+    ]
+  },
+  {
+    "category": "International Conference",
+    "title": "Batch-Mix Negative Sampling for Learning Recommendation Retrievers",
+    "authors": "Yongfu Fan, Jin Chen, Yongquan Jiang, Defu Lian, Fangda Guo, Kai Zheng.",
+    "venue": "32nd ACM International Conference on Information and Knowledge Management (CIKM 2023), pp. 494-503, Birmingham, UK. ( CCF-B )",
+    "links": [
+      {
+        "label": "Batch-Mix Negative Sampling for Learning Recommendation Retrievers",
+        "url": "https://dl.acm.org/doi/10.1145/3583780.3614789"
+      },
+      {
+        "label": "CODE",
+        "url": "https://github.com/FangdaGuo/BMNS"
+      }
+    ]
+  },
+  {
+    "category": "International Conference",
+    "title": "OpenGDA: Graph Domain Adaptation Benchmark for Cross-network Learning",
+    "authors": "Boshen Shi, Yongqing Wang, Fangda Guo*, Jiangli Shao, Huawei Shen, Xueqi Cheng.",
+    "venue": "32nd ACM International Conference on Information and Knowledge Management (CIKM 2023), pp. 5396-5400, Birmingham, UK. ( CCF-B )",
+    "links": [
+      {
+        "label": "OpenGDA: Graph Domain Adaptation Benchmark for Cross-network Learning",
+        "url": "https://dl.acm.org/doi/10.1145/3583780.3615127"
+      },
+      {
+        "label": "CODE",
+        "url": "https://github.com/FangdaGuo/OpenGDA"
+      }
+    ]
+  },
+  {
+    "category": "International Conference",
+    "title": "DCGNN: Dual-Channel Graph Neural Network for Social Bot Detection",
+    "authors": "Nuoyan Lyu, Bingbing Xu, Fangda Guo*, Huawei Shen.",
+    "venue": "32nd ACM International Conference on Information and Knowledge Management (CIKM 2023), pp. 4155-4159, Birmingham, UK. ( CCF-B )",
+    "links": [
+      {
+        "label": "DCGNN: Dual-Channel Graph Neural Network for Social Bot Detection",
+        "url": "https://dl.acm.org/doi/10.1145/3583780.3615237"
+      },
+      {
+        "label": "CODE",
+        "url": "https://github.com/FangdaGuo/DCGNN"
+      }
+    ]
+  },
+  {
+    "category": "International Conference",
+    "title": "Multi-attributed Community Search in Road-social Networks",
+    "authors": "Fangda Guo, Ye Yuan, Guoren Wang, Xiangguo Zhao, Hao Sun.",
+    "venue": "37th IEEE International Conference on Data Engineering (ICDE 2021), pp. 109-120, Chania, Greece, Apr 19-22. ( CCF-A )",
+    "links": [
+      {
+        "label": "Multi-attributed Community Search in Road-social Networks",
+        "url": "https://fangdaguo.github.io/papers/MAC.pdf"
+      },
+      {
+        "label": "CODE",
+        "url": "https://github.com/FangdaGuo/MAIC"
+      }
+    ]
+  },
+  {
+    "category": "International Conference",
+    "title": "Cohesive Group Nearest Neighbor Queries Over Road-Social Networks",
+    "authors": "Fangda Guo, Ye Yuan, Guoren Wang, Lei Chen, Xiang Lian, Zimeng Wang.",
+    "venue": "35th IEEE International Conference on Data Engineering (ICDE 2019), pp. 434-445, Macau, China, Apr 8-11. ( CCF-A )",
+    "links": [
+      {
+        "label": "Cohesive Group Nearest Neighbor Queries Over Road-Social Networks",
+        "url": "https://fangdaguo.github.io/papers/ICDE_manuscript.pdf"
+      }
+    ]
+  },
+  {
+    "category": "International Conference",
+    "title": "A data Processing Method for Fault Prediction of Industrial Pipeline Time Series Data",
+    "authors": "Bo Yu, Fulong Xu, Fangda Guo, Sai Gao.",
+    "venue": "4th IEEE International Conference on Computer and Communications (ICCC 2018), pp. 1779-1784, Chengdu, China, Dec 7-10.",
+    "links": [
+      {
+        "label": "A data Processing Method for Fault Prediction of Industrial Pipeline Time Series Data",
+        "url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8780716"
+      }
+    ]
+  },
+  {
+    "category": "International Conference",
+    "title": "Compressive Sensing with Measurement Matrix Constructed by Cat Map",
+    "authors": "International Symposium on Nonlinear Theory and its Applications (NOLTA 2014), pp. 389-392, Luzern, Switzerland, Sep 14-18.",
+    "venue": "",
+    "links": [
+      {
+        "label": "Compressive Sensing with Measurement Matrix Constructed by Cat Map",
+        "url": "https://www.ieice.org/nolta/symposium/archive/2014/articles/C1L-A3-6077.pdf"
+      }
+    ]
+  },
+  {
+    "category": "International Conference",
+    "title": "Gabor-Filtering-Based Completed Local Binary Patterns for Land-Use Scene Classification",
+    "authors": "Chen Chen, Libing Zhou, Jianzhong Guo, Wei Li, Hongjun Su, Fangda Guo.",
+    "venue": "IEEE International Conference on Multimedia Big Data (BigMM 2015), pp 324-329, Beijing, China, Apr 20-22.",
+    "links": [
+      {
+        "label": "Gabor-Filtering-Based Completed Local Binary Patterns for Land-Use Scene Classification",
+        "url": "https://fangdaguo.github.io/papers/BigMM_manuscript.pdf"
+      }
+    ]
+  },
+  {
+    "category": "Chinese Journal",
+    "title": "A Survey of Community Discovery in Attribute-Heterogeneous Graphs",
+    "authors": "Yanghao Liu, Fangda Guo*, Di Yao, Zhenyu Wen, Peng Cheng, Huawei Shen, Xueqi Cheng.",
+    "venue": "Journal of Chinese Information Processing, accepted. ( CCF-T1 )",
+    "links": []
+  },
+  {
+    "category": "Chinese Journal",
+    "title": "Relation Classification Based on Multi-Head Attention and Bidirectional Long Short-Term Memory Networks",
+    "authors": "Feng Liu, Sai Gao, Bihui Yu, Fangda Guo.",
+    "venue": "Computer Systems & Applications, vol. 28, no. 6, pp. 118-124, Jun 2019. ( CCF-C )",
+    "links": [
+      {
+        "label": "Relation Classification Based on Multi-Head Attention and Bidirectional Long Short-Term Memory Networks",
+        "url": "https://www.c-s-a.org.cn/csaen/article/abstract/6944?st=article_issue"
+      }
+    ]
+  },
+  {
+    "category": "Chinese Journal",
+    "title": "IoT Application Service Platform Based on Message Middleware and MongoDB",
+    "authors": "Feng Liu, Zhaopeng Wang, Bo Yu, Fangda Guo.",
+    "venue": "Computer Systems & Applications, vol. 28, no. 5, pp. 90-94, May 2019. ( CCF-C )",
+    "links": [
+      {
+        "label": "IoT Application Service Platform Based on Message Middleware and MongoDB",
+        "url": "https://www.c-s-a.org.cn/csa/article/abstract/6891"
+      }
+    ]
+  },
+  {
+    "category": "Chinese Journal",
+    "title": "Time Optimal Trajectory Planning Algorithm for Industrial Robots with Improved Particle Swarm Optimization",
+    "authors": "Yubao Wang, Shiyu Wang, Beibei Li, Fangda Guo.",
+    "venue": "Journal of Chinese Computer Systems, vol. 39, no. 8, pp. 1878-1881, Aug 2018. ( CCF-B )",
+    "links": [
+      {
+        "label": "Time Optimal Trajectory Planning Algorithm for Industrial Robots with Improved Particle Swarm Optimization",
+        "url": "https://en.cnki.com.cn/Article_en/CJFDTotal-XXWX201808046.htm"
+      }
+    ]
+  }
+]

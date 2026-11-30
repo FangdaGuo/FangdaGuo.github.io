@@ -1,0 +1,10 @@
+{
+  "context":{"en":"Students and mentees associated with the research group at ICT, CAS (2021–2026). The list reflects the prior public homepage and may not represent current lab membership after the move to SIA.","zh":"以下为 2021–2026 年在中国科学院计算技术研究所期间指导的学生与团队成员，信息来自此前公开主页；调入沈阳自动化所后的当前团队名单尚未更新。"},
+  "summary":[{"value":"4","label":{"en":"Ph.D. students mentored","zh":"名博士生指导经历"}},{"value":"10","label":{"en":"Master's students mentored","zh":"名硕士生指导经历"}},{"value":"3","label":{"en":"Undergraduate mentees listed","zh":"名本科生指导经历"}}],
+  "groups":[
+    {"title":{"en":"Ph.D. students","zh":"博士生"},"people":[{"name":"Yanghao Liu","institution":"UCAS"},{"name":"Boshen Shi","institution":"UCAS"},{"name":"Jiangli Shao","institution":"UCAS"},{"name":"Shiyuan Xu","institution":"The University of Hong Kong"}]},
+    {"title":{"en":"Master's students","zh":"硕士生"},"people":[{"name":"Xuanpu Luo","institution":"UCAS"},{"name":"Cheng Yu","institution":"UCAS"},{"name":"Guoxin Chen","institution":"UCAS"},{"name":"Haowen Gao","institution":"UCAS"},{"name":"Nuoyan Lyu","institution":"BUPT"},{"name":"Jiutai Jia","institution":"BJTU"},{"name":"Yirui Tan","institution":"BJUT"},{"name":"Zimeng Wang","institution":"NEU"},{"name":"Hao Sun","institution":"NEU"},{"name":"Siqi Sun","institution":"NEU"}]},
+    {"title":{"en":"Undergraduate students","zh":"本科生"},"people":[{"name":"Jiajun Xu","institution":"BNU"},{"name":"Jinlei Chen","institution":"NEU"},{"name":"Yuhan Liu","institution":"NEU"}]}
+  ],
+  "note":{"en":"The 2026 CV materials report co-supervision of 4 Ph.D. and 10 Master's students. Students' affiliations are shown as listed on the prior homepage.","zh":"2026 年简历材料记录协助培养博士生 4 名、硕士生 10 名。学生单位按此前主页所列。"}
+}

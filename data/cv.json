@@ -1,0 +1,583 @@
+{
+  "employment": [
+    {
+      "period": "2026.10–Present",
+      "title": {
+        "en": "Professor / Researcher",
+        "zh": "研究员"
+      },
+      "organization": {
+        "en": "Shenyang Institute of Automation, Chinese Academy of Sciences",
+        "zh": "中国科学院沈阳自动化研究所"
+      },
+      "unit": {
+        "en": "State Key Laboratory of Robotics and Intelligent Systems",
+        "zh": "机器人与智能系统全国重点实验室"
+      },
+      "detail": {
+        "en": "Leads machine-intelligence algorithm research for underwater unmanned equipment.",
+        "zh": "负责水下无人装备机器智能算法方向。"
+      }
+    },
+    {
+      "period": "2021.11–2026.09",
+      "title": {
+        "en": "Special Research Assistant; Associate Researcher",
+        "zh": "特别研究助理、副研究员"
+      },
+      "organization": {
+        "en": "Institute of Computing Technology, Chinese Academy of Sciences",
+        "zh": "中国科学院计算技术研究所"
+      },
+      "unit": {
+        "en": "State Key Laboratory of AI Safety",
+        "zh": "智能算法安全全国重点实验室"
+      },
+      "detail": {
+        "en": "Led the cognitive-mapping direction in social cognition computing.",
+        "zh": "负责社会认知计算中的认知测绘方向。"
+      }
+    },
+    {
+      "period": "2024.09–2026.08",
+      "title": {
+        "en": "Seconded Business Officer",
+        "zh": "借调任业务主管"
+      },
+      "organization": {
+        "en": "Bureau of Strategic High-Tech Research and Development, Chinese Academy of Sciences",
+        "zh": "中国科学院战略高技术研究局"
+      },
+      "unit": {
+        "en": "Secondment",
+        "zh": "借调经历"
+      },
+      "detail": {
+        "en": "Supported strategic technology planning and coordination.",
+        "zh": "承担战略科技规划与协调相关工作。"
+      }
+    },
+    {
+      "period": "2022.04–2024.09",
+      "title": {
+        "en": "Director, Expert Group Office",
+        "zh": "方向专家组办公室主任"
+      },
+      "organization": {
+        "en": "Science and Technology Commission",
+        "zh": "科技委"
+      },
+      "unit": {
+        "en": "Concurrent appointment",
+        "zh": "兼任职务"
+      },
+      "detail": {
+        "en": "Served concurrently while at ICT, CAS.",
+        "zh": "在中国科学院计算技术研究所工作期间兼任。"
+      }
+    }
+  ],
+  "education": [
+    {
+      "period": "2015.09–2021.10",
+      "degree": {
+        "en": "Ph.D., Computer Science / Computer Architecture",
+        "zh": "博士，计算机科学与技术 / 计算机系统结构"
+      },
+      "organization": {
+        "en": "Northeastern University, China",
+        "zh": "东北大学"
+      },
+      "detail": {
+        "en": "Supervisor: Prof. Guoren Wang; joint Ph.D. research at the University of Edinburgh (2016–2017, China Scholarship Council). Outstanding doctoral dissertation.",
+        "zh": "导师：王国仁教授；2016–2017 年国家公派赴爱丁堡大学博士联合培养；优秀博士学位论文。"
+      }
+    },
+    {
+      "period": "2014.09–2015.09",
+      "degree": {
+        "en": "M.S., Computer Engineering",
+        "zh": "硕士，计算机工程"
+      },
+      "organization": {
+        "en": "University of Pavia, Italy",
+        "zh": "意大利帕维亚大学"
+      },
+      "detail": {
+        "en": "Full scholarship; Italian national scholarship.",
+        "zh": "全奖，获意大利国家奖学金。"
+      }
+    },
+    {
+      "period": "2013.09–2015.07",
+      "degree": {
+        "en": "M.S., Software Engineering",
+        "zh": "硕士，软件工程"
+      },
+      "organization": {
+        "en": "Northeastern University, China",
+        "zh": "东北大学"
+      },
+      "detail": {
+        "en": "Recommended admission; outstanding master's dissertation.",
+        "zh": "推免硕士；优秀硕士学位论文。"
+      }
+    },
+    {
+      "period": "2009.09–2013.06",
+      "degree": {
+        "en": "B.E., Software Engineering",
+        "zh": "学士，软件工程"
+      },
+      "organization": {
+        "en": "Northeastern University, China",
+        "zh": "东北大学"
+      },
+      "detail": {
+        "en": "Four-year merit-student and outstanding student-cadre honors.",
+        "zh": "连续四年获三好学生、优秀学生干部 / 标兵。"
+      }
+    }
+  ],
+  "projects": [
+    {
+      "period": "2024.01–2026.12",
+      "name": "大规模属性异质图的社区发现研究",
+      "program": {
+        "en": "National Natural Science Foundation of China · Young Scientists Fund",
+        "zh": "国家自然科学基金青年科学基金项目"
+      },
+      "amount": "30 万元",
+      "role": {
+        "en": "Principal Investigator",
+        "zh": "主持"
+      },
+      "title": {
+        "en": "Community discovery in large-scale attributed heterogeneous graphs",
+        "zh": "大规模属性异质图的社区发现研究"
+      },
+      "amountEn": "CNY 300,000"
+    },
+    {
+      "period": "2024.09–2026.09",
+      "name": "网络空间群体认知测绘关键技术及应用",
+      "program": {
+        "en": "CAS Key Deployment Project",
+        "zh": "中国科学院科技创新专项重点部署项目"
+      },
+      "amount": "300 万元",
+      "role": {
+        "en": "Principal Investigator (Youth Talent)",
+        "zh": "主持（青年人才）"
+      },
+      "title": {
+        "en": "Key technologies for group cognition mapping in cyberspace",
+        "zh": "网络空间群体认知测绘关键技术及应用"
+      },
+      "amountEn": "CNY 3 million"
+    },
+    {
+      "period": "2021.11–2023.11",
+      "name": "多层信息网络的社区发现研究",
+      "program": {
+        "en": "CAS Special Research Assistant Program",
+        "zh": "中国科学院特别研究助理资助项目"
+      },
+      "amount": "80 万元",
+      "role": {
+        "en": "Principal Investigator",
+        "zh": "主持"
+      },
+      "title": {
+        "en": "Community discovery in multilayer information networks",
+        "zh": "多层信息网络的社区发现研究"
+      },
+      "amountEn": "CNY 800,000"
+    },
+    {
+      "period": "2022.06–2024.06",
+      "name": "面向大规模时序图的社区发现研究",
+      "program": {
+        "en": "China Postdoctoral Science Foundation",
+        "zh": "中国博士后科学基金面上资助"
+      },
+      "amount": "8 万元",
+      "role": {
+        "en": "Principal Investigator",
+        "zh": "主持"
+      },
+      "title": {
+        "en": "Community discovery in large-scale temporal graphs",
+        "zh": "面向大规模时序图的社区发现研究"
+      },
+      "amountEn": "CNY 80,000"
+    },
+    {
+      "period": "2022.06–2023.12",
+      "name": "数字人形象展示技术",
+      "program": {
+        "en": "Science and Technology Commission project",
+        "zh": "科技委项目"
+      },
+      "amount": "500 万元",
+      "role": {
+        "en": "Executive lead",
+        "zh": "执行负责"
+      },
+      "title": {
+        "en": "Digital human identity and image presentation technologies",
+        "zh": "数字人形象展示技术"
+      },
+      "amountEn": "CNY 5 million"
+    },
+    {
+      "period": "2023.11–2024.10",
+      "name": "认知系统的表征建模与调控机理研究",
+      "program": {
+        "en": "CAS Strategic Priority Research Program",
+        "zh": "中国科学院战略先导计划"
+      },
+      "amount": "39 万元",
+      "role": {
+        "en": "Executive lead",
+        "zh": "执行负责"
+      },
+      "title": {
+        "en": "Representation modeling and regulation mechanisms for cognitive systems",
+        "zh": "认知系统的表征建模与调控机理研究"
+      },
+      "amountEn": "CNY 390,000"
+    },
+    {
+      "period": "2023.05–2024.12",
+      "name": "可计算文化大模型构建技术",
+      "program": {
+        "en": "Science and Technology Commission project",
+        "zh": "科技委项目"
+      },
+      "amount": "1,000 万元",
+      "role": {
+        "en": "Core team member",
+        "zh": "骨干"
+      },
+      "title": {
+        "en": "Technologies for building a computational culture foundation model",
+        "zh": "可计算文化大模型构建技术"
+      },
+      "amountEn": "CNY 10 million"
+    },
+    {
+      "period": "2022.08–2024.07",
+      "name": "面向特定舆论场的认知理解关键技术研究",
+      "program": {
+        "en": "National Key R&D Program of China",
+        "zh": "国家重点研发计划课题"
+      },
+      "amount": "593 万元",
+      "role": {
+        "en": "Core team member",
+        "zh": "骨干"
+      },
+      "title": {
+        "en": "Key technologies for cognition and understanding in targeted public-opinion settings",
+        "zh": "面向特定舆论场的认知理解关键技术研究"
+      },
+      "amountEn": "CNY 5.93 million"
+    },
+    {
+      "period": "2023.11–2026.10",
+      "name": "面向非法集资风险主体的隐性知识建模与分析方法研究",
+      "program": {
+        "en": "National Key R&D Program subproject",
+        "zh": "国家重点研发计划子课题"
+      },
+      "amount": "280 万元（简历材料）",
+      "role": {
+        "en": "Core team member",
+        "zh": "骨干"
+      },
+      "title": {
+        "en": "Latent-knowledge modeling and analysis for illegal fundraising risk entities",
+        "zh": "面向非法集资风险主体的隐性知识建模与分析方法研究"
+      },
+      "amountEn": "CNY 2.8 million (CV materials)"
+    },
+    {
+      "period": "2022.04–2023.12",
+      "name": "面向特定场景的社会域建模技术",
+      "program": {
+        "en": "Science and Technology Commission project",
+        "zh": "科技委项目"
+      },
+      "amount": "240 万元",
+      "role": {
+        "en": "Core team member",
+        "zh": "骨干"
+      },
+      "title": {
+        "en": "Social-domain modeling technologies for specific scenarios",
+        "zh": "面向特定场景的社会域建模技术"
+      },
+      "amountEn": "CNY 2.4 million"
+    },
+    {
+      "period": "2023.12–2028.11",
+      "name": "认知博弈的交互模拟",
+      "program": {
+        "en": "CAS Strategic Priority Research Program, Class B",
+        "zh": "中国科学院先导专项 B 类"
+      },
+      "amount": "1,163.98 万元",
+      "role": {
+        "en": "Core team member",
+        "zh": "骨干"
+      },
+      "title": {
+        "en": "Interactive simulation of cognitive games",
+        "zh": "认知博弈的交互模拟"
+      },
+      "amountEn": "CNY 11.6398 million"
+    },
+    {
+      "period": "2022.06–2024.06",
+      "name": "内容分析系统",
+      "program": {
+        "en": "National Computer Network and Information Security Management Center project",
+        "zh": "国家计算机网络与信息安全管理中心项目"
+      },
+      "amount": "1,175 万元",
+      "role": {
+        "en": "Participant",
+        "zh": "参与"
+      },
+      "title": {
+        "en": "Content analysis system",
+        "zh": "内容分析系统"
+      },
+      "amountEn": "CNY 11.75 million"
+    },
+    {
+      "period": "—",
+      "name": "大图数据管理与分析的基础理论与关键技术研究",
+      "program": {
+        "en": "NSFC Key Program",
+        "zh": "国家自然科学基金重点项目"
+      },
+      "amount": "—",
+      "role": {
+        "en": "Participant",
+        "zh": "参与"
+      },
+      "title": {
+        "en": "Fundamental theory and key technologies for large-graph data management and analysis",
+        "zh": "大图数据管理与分析的基础理论与关键技术研究"
+      },
+      "amountEn": "—"
+    },
+    {
+      "period": "—",
+      "name": "应用驱动的大图数据建模理论与算法研究",
+      "program": {
+        "en": "NSFC Key Program",
+        "zh": "国家自然科学基金重点项目"
+      },
+      "amount": "—",
+      "role": {
+        "en": "Participant",
+        "zh": "参与"
+      },
+      "title": {
+        "en": "Application-driven theory and algorithms for large-graph data modeling",
+        "zh": "应用驱动的大图数据建模理论与算法研究"
+      },
+      "amountEn": "—"
+    },
+    {
+      "period": "—",
+      "name": "面向社会计算的众包数据管理与分析技术研究",
+      "program": {
+        "en": "NSFC Research Fund for International Young Scientists / Hong Kong and Macao Scholars",
+        "zh": "国家自然科学基金海外及港澳学者合作研究基金"
+      },
+      "amount": "—",
+      "role": {
+        "en": "Participant",
+        "zh": "参与"
+      },
+      "title": {
+        "en": "Crowdsourced data management and analysis for social computing",
+        "zh": "面向社会计算的众包数据管理与分析技术研究"
+      },
+      "amountEn": "—"
+    },
+    {
+      "period": "—",
+      "name": "批流融合大数据计算系统",
+      "program": {
+        "en": "National Key R&D Program of China",
+        "zh": "国家重点研发计划课题"
+      },
+      "amount": "—",
+      "role": {
+        "en": "Participant",
+        "zh": "参与"
+      },
+      "title": {
+        "en": "A batch-and-stream unified big-data computing system",
+        "zh": "批流融合大数据计算系统"
+      },
+      "amountEn": "—"
+    },
+    {
+      "period": "—",
+      "name": "基于动态异构图语义分析的知识图谱存储和检索关键技术研究",
+      "program": {
+        "en": "National Key R&D Program of China",
+        "zh": "国家重点研发计划课题"
+      },
+      "amount": "—",
+      "role": {
+        "en": "Participant",
+        "zh": "参与"
+      },
+      "title": {
+        "en": "Knowledge-graph storage and retrieval through semantic analysis of dynamic heterogeneous graphs",
+        "zh": "基于动态异构图语义分析的知识图谱存储和检索关键技术研究"
+      },
+      "amountEn": "—"
+    }
+  ],
+  "honors": [
+    {
+      "en": "Outstanding Researcher; ICT, CAS New Hundred Stars Program; Outstanding Employee, State Key Laboratory",
+      "zh": "优秀科研人员 / 优秀研究人员；中国科学院计算技术研究所“新百星计划”；全国重点实验室优秀员工"
+    },
+    {
+      "en": "Provincial recommendation for an outstanding doctoral dissertation; outstanding doctoral and master’s dissertations",
+      "zh": "省优秀博士学位论文推荐；优秀博士、硕士学位论文"
+    },
+    {
+      "en": "CAS Special Research Assistant Program; CAS Key Deployment Young Talent Program",
+      "zh": "中国科学院特别研究助理资助；中国科学院重点部署青年人才"
+    },
+    {
+      "en": "China Scholarship Council funding; Italian National Scholarship",
+      "zh": "国家留学基金资助；意大利国家奖学金"
+    },
+    {
+      "en": "National-level Outstanding Award, National College Student Innovation Experiment Program",
+      "zh": "全国大学生创新实验计划国家级优秀"
+    },
+    {
+      "en": "“Challenge Cup” provincial-level special prize / first prize; provincial first prize in the National Business Plan Competition",
+      "zh": "“挑战杯”省部级特等奖 / 一等奖；全国创业计划竞赛省级一等奖"
+    },
+    {
+      "en": "Top 30 finalist, Million Young Entrepreneurs Program; national merit award, Android Application Development Challenge",
+      "zh": "百万青年创业计划全国总决赛三十强；Android 应用开发挑战赛国家级优秀奖"
+    },
+    {
+      "en": "Huawei Scholarship; Outstanding Graduate Student Scholarship; Outstanding Student Scholarship",
+      "zh": "华为奖学金、优秀研究生奖学金、优秀学生奖学金"
+    },
+    {
+      "en": "CbvFL selected as one of the best-ranked papers at ICDM 2026 (as listed on the prior academic homepage)",
+      "zh": "ICDM 2026 CbvFL 入选高排名论文（按个人主页简历资料）"
+    }
+  ],
+  "service": [
+    {
+      "label": {
+        "en": "Area Chair",
+        "zh": "领域主席"
+      },
+      "detail": {
+        "en": "WWW 2027",
+        "zh": "WWW 2027"
+      }
+    },
+    {
+      "label": {
+        "en": "Program Committee",
+        "zh": "程序委员会"
+      },
+      "detail": {
+        "en": "KDD 2025–2027; AAAI 2023–2027; ACM Multimedia 2025; WWW 2024; CIKM 2022–2026; ICDM 2025–2026; DASFAA 2026; IEEE BigData 2024; and others.",
+        "zh": "KDD 2025–2027；AAAI 2023–2027；ACM Multimedia 2025；WWW 2024；CIKM 2022–2026；ICDM 2025–2026；DASFAA 2026；IEEE BigData 2024 等。"
+      }
+    },
+    {
+      "label": {
+        "en": "Journal / conference reviewer",
+        "zh": "期刊 / 会议审稿"
+      },
+      "detail": {
+        "en": "TKDE, VLDB Journal, WWW Journal, SIGMOD, PVLDB, ICDE, KDD, SIGIR, ESWA, Frontiers of Computer Science, CVPR, and others.",
+        "zh": "TKDE、VLDB Journal、WWW Journal、SIGMOD、PVLDB、ICDE、KDD、SIGIR、ESWA、《Frontiers of Computer Science》、CVPR 等。"
+      }
+    },
+    {
+      "label": {
+        "en": "Editorial / committee service",
+        "zh": "编辑与学术委员会"
+      },
+      "detail": {
+        "en": "Guest Editor for Applied Sciences; CCF committees on Big Data, Database, and Information Systems; CAAI committee on Intelligent Services.",
+        "zh": "《Applied Sciences》客座编辑；CCF 大数据、数据库、信息系统专委；CAAI 智能服务专委。"
+      }
+    },
+    {
+      "label": {
+        "en": "Professional memberships",
+        "zh": "学术团体"
+      },
+      "detail": {
+        "en": "IEEE; China Computer Federation (CCF); Chinese Association for Artificial Intelligence (CAAI); Chinese Information Processing Society of China.",
+        "zh": "IEEE；中国计算机学会（CCF）；中国人工智能学会（CAAI）；中国中文信息学会。"
+      }
+    },
+    {
+      "label": {
+        "en": "Invited talks",
+        "zh": "学术报告"
+      },
+      "detail": {
+        "en": "15 talks at international academic conferences, including ICDE 2019, ICDE 2021, ICDE 2024, and CAAI National Forum on Intelligent Technology and Services (2019).",
+        "zh": "在国际学术会议作报告 15 次，包括 ICDE 2019、ICDE 2021、ICDE 2024，以及 2019 年 CAAI 全国智能技术与服务学术论坛。"
+      }
+    }
+  ],
+  "patents": [
+    {
+      "name": "红外式多点交互电子白板系统及白板投影标定方法",
+      "meta": "专利号：ZL201210376112.8",
+      "title": {
+        "en": "Multi-point infrared interactive whiteboard system and projection calibration method",
+        "zh": "红外式多点交互电子白板系统及白板投影标定方法"
+      },
+      "metaEn": "Patent No.: ZL201210376112.8"
+    },
+    {
+      "name": "一种基于多维属性得分的 top-j 社区搜索方法及装置",
+      "meta": "公开 / 申请号：CN113221022A",
+      "title": {
+        "en": "Top-j community search method and apparatus based on multidimensional attribute scores",
+        "zh": "一种基于多维属性得分的 top-j 社区搜索方法及装置"
+      },
+      "metaEn": "Publication / application No.: CN113221022A"
+    },
+    {
+      "name": "红外式多点交互电子白板系统",
+      "meta": "软件著作权登记号：2013SR069763",
+      "title": {
+        "en": "Multi-point infrared interactive whiteboard system",
+        "zh": "红外式多点交互电子白板系统"
+      },
+      "metaEn": "Software copyright registration No.: 2013SR069763"
+    }
+  ],
+  "snapshot": {
+    "en": "CV snapshot: October 2026. Project descriptions and funding figures follow the public homepage and supplied CV materials.",
+    "zh": "简历数据截至 2026 年 10 月。项目名称与经费依据现有公开主页和所提供的简历材料整理。"
+  }
+}

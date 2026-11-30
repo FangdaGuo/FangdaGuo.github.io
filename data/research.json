@@ -1,0 +1,43 @@
+{
+  "snapshot": {"en":"Research profile and metrics summarized in the 2026 CV materials.","zh":"研究成果与指标依据 2026 年简历材料整理。"},
+  "metrics": [
+    {"value":"52", "label":{"en":"peer-reviewed papers", "zh":"篇同行评审论文"}},
+    {"value":"35", "label":{"en":"first / corresponding-author papers", "zh":"篇一作 / 通讯作者论文"}},
+    {"value":"13 / 29", "label":{"en":"CCF-A / CCF-B papers", "zh":"篇 CCF-A / CCF-B 论文"}},
+    {"value":"800+", "label":{"en":"citations in five years", "zh":"次近五年引用"}}
+  ],
+  "tracks": [
+    {
+      "id":"complex-networks", "number":"01", "title":{"en":"Complex network intelligence", "zh":"复杂网络智能分析"},
+      "question":{"en":"How can we find meaningful groups, infer hidden relationships, and connect identities across heterogeneous networks?", "zh":"如何在异质网络中识别有意义的群组、推断隐含关系，并实现跨网络身份关联？"},
+      "summary":{"en":"A long-running program on graph intelligence, combining data mining, graph management, social computing, and causal reasoning.", "zh":"围绕图智能开展长期研究，融合数据挖掘、图管理、社会计算与因果推理。"},
+      "contributions":[
+        {"title":{"en":"Target group perception", "zh":"目标群组感知"},"text":{"en":"Flexible community models and heterogeneous graph methods for discovering groups across preference spaces and attribute-rich networks.","zh":"构建灵活的群组模型与异质图方法，在偏好空间和丰富属性网络中发现目标群组。"},"result":{"en":"Reported in the 2026 CV: search efficiency improved by 2–4 orders of magnitude; group-perception effectiveness improved by up to 80%.","zh":"2026 年简历材料所列结果：搜索效率提升 2–4 个数量级，群组感知效能最高提升 80%。"}},
+        {"title":{"en":"Latent relation inference", "zh":"隐含关系推断"},"text":{"en":"Geographic partitioning, balanced search, trajectory completion, and temporal graph modeling for reasoning over sparse or concealed relations.","zh":"通过地理分区、平衡搜索、轨迹补全和时序图建模，对稀疏或隐蔽关系进行推断。"},"result":{"en":"Reported trajectory-completion improvements of up to 25%, with theoretical bounds for spatial queries.","zh":"材料报告轨迹补全效果最高提升 25%，并为多类空间查询建立理论边界。"}},
+        {"title":{"en":"Cross-domain entity mapping", "zh":"跨域实体映射"},"text":{"en":"Causal and distribution-aware methods for aligning entities across networks despite differences in attributes and graph structure.","zh":"面向属性与图结构分布差异，研究因果增强、分布纠偏的跨网络实体对齐方法。"},"result":{"en":"Reported top-5 identity-mapping accuracy of 97% and a 22.57% improvement in biased node classification.","zh":"材料报告身份映射 Top-5 准确率达 97%，偏置节点分类准确率提升 22.57%。"}}
+      ],
+      "keywords":["Community search","Graph domain adaptation","Social network alignment","Causal graph learning"]
+    },
+    {
+      "id":"underwater", "number":"02", "title":{"en":"Underwater embodied intelligence", "zh":"水下具身智能"},
+      "question":{"en":"How can autonomous underwater equipment sense, learn, and act reliably when real-world data is sparse and the environment is hard to observe?", "zh":"在实航数据稀缺、环境观测困难的条件下，如何让水下无人装备可靠感知、学习与行动？"},
+      "summary":{"en":"A new direction at SIA, CAS, drawing on graph data, multimodal learning, and trustworthy decision systems to address data, knowledge, and robustness challenges underwater.", "zh":"在中国科学院沈阳自动化研究所开展的新方向，结合图数据、多模态学习与可信决策，研究水下场景中的数据、知识和鲁棒性问题。"},
+      "contributions":[
+        {"title":{"en":"Multimodal knowledge systems", "zh":"多模态知识体系"},"text":{"en":"Unify acoustic, vision, navigation, and other observations into a shared representation; construct a hierarchical knowledge graph for structured events and long-horizon task reasoning.","zh":"统一声学、视觉、导航等多源观测，构建层级知识图谱，支持事件结构化与长程任务推理。"}},
+        {"title":{"en":"Physics-informed sim-to-real data", "zh":"物理约束的数实对齐与数据增强"},"text":{"en":"Combine physical constraints, including fluid and rigid-body dynamics, with sparse real-world trials to improve trajectory generation, completion, and evaluation.","zh":"将流体与刚体动力学等物理约束融入少量实航数据，改进轨迹生成、补全与评测。"}},
+        {"title":{"en":"Self-learning embodied decisions", "zh":"自学习具身决策"},"text":{"en":"Study causal disentanglement and cross-domain transfer so decision systems can adapt to constrained underwater platforms and improve through closed-loop operation.","zh":"研究因果解耦与跨域迁移，使决策系统能够适配受限水下平台并在闭环运行中持续改进。"}}
+      ],
+      "roadmap": {
+        "near":{"en":"Build a multimodal knowledge foundation and data pipeline; prototype underwater-specific data processing and knowledge-graph tools.","zh":"构建多模态知识底座与数据处理流程，研发水下专用数据处理和知识图谱原型。"},
+        "long":{"en":"Develop quality evaluation, automated cleaning and annotation, online diagnostics, and embodied models that support autonomous multi-step tasks.","zh":"推进数据质量评测、自动清洗标注、在线诊断，以及支撑多步自主任务的具身模型。"}
+      },
+      "keywords":["Embodied intelligence","Underwater robotics","Multimodal data","Sim-to-real","Knowledge graphs"]
+    }
+  ],
+  "selectedProjects": [
+    {"title":{"en":"Community discovery in large-scale attributed heterogeneous graphs","zh":"大规模属性异质图的社区发现研究"},"source":{"en":"National Natural Science Foundation of China (Young Scientists Fund)","zh":"国家自然科学基金青年科学基金项目"},"period":"2024.01–2026.12","role":{"en":"PI","zh":"主持"}},
+    {"title":{"en":"Key technologies for group cognition mapping in cyberspace","zh":"网络空间群体认知测绘关键技术及应用"},"source":{"en":"CAS Key Deployment Project · Young Talent","zh":"中国科学院重点部署项目·青年人才"},"period":"2024.09–2026.09","role":{"en":"PI","zh":"主持"}},
+    {"title":{"en":"Community discovery in multilayer information networks","zh":"多层信息网络的社区发现研究"},"source":{"en":"CAS Special Research Assistant Program","zh":"中国科学院特别研究助理资助项目"},"period":"2021.11–2023.11","role":{"en":"PI","zh":"主持"}},
+    {"title":{"en":"Community discovery in large-scale temporal graphs","zh":"面向大规模时序图的社区发现研究"},"source":{"en":"China Postdoctoral Science Foundation","zh":"中国博士后科学基金"},"period":"2022.06–2024.06","role":{"en":"PI","zh":"主持"}}
+  ]
+}

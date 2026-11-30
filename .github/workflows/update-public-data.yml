@@ -1,0 +1,37 @@
+name: Update academic news and links
+
+on:
+  schedule:
+    - cron: "17 2 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: academic-data-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the homepage
+        uses: actions/checkout@v4
+      - name: Refresh DBLP and GitHub data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/update_public_data.py
+      - name: Build the offline-friendly data bundle
+        run: python3 scripts/build_site_data.py
+      - name: Commit updated public data
+        run: |
+          if git diff --quiet; then
+            echo "No public data changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/publications-dblp.json data/repositories.json data/news-auto.json data/update-meta.json assets/data.js
+          git commit -m "chore: refresh academic news and links"
+          git push
